@@ -1,0 +1,3 @@
+/dev/block/bootdevice/by-name/system  /system  ext4  ro
+/dev/block/bootdevice/by-name/data    /data    ext4  rw
+/dev/block/bootdevice/by-name/cache   /cache   ext4  rw
